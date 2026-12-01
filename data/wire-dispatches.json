@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:17:02.946Z",
+  "generatedAt": "2026-12-01T03:50:43.251Z",
   "username": "tjindl",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "repoUrl": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 97827,
+      "stars": 97924,
       "logo": "https://github.com/vllm-project.png",
       "prs": [
         {
@@ -27,7 +27,7 @@
       "repoUrl": "https://github.com/NVIDIA/cudf",
       "description": "cuDF - GPU DataFrame Library ",
       "language": "C++",
-      "stars": 9814,
+      "stars": 9813,
       "logo": "https://github.com/NVIDIA.png",
       "prs": [
         {
