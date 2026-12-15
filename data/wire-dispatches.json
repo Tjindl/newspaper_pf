@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:23:01.707Z",
+  "generatedAt": "2026-12-15T10:48:04.765Z",
   "username": "tjindl",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "repoUrl": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 98826,
+      "stars": 98859,
       "logo": "https://github.com/vllm-project.png",
       "prs": [
         {
@@ -27,7 +27,7 @@
       "repoUrl": "https://github.com/NVIDIA/cudf",
       "description": "cuDF - GPU DataFrame Library ",
       "language": "C++",
-      "stars": 9830,
+      "stars": 9828,
       "logo": "https://github.com/NVIDIA.png",
       "prs": [
         {
@@ -242,6 +242,14 @@
       "stars": 0,
       "logo": "https://github.com/Science-Undergraduate-Society.png",
       "prs": [
+        {
+          "title": "new changes",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/22",
+          "number": 22,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-15T03:15:42Z"
+        },
         {
           "title": "second",
           "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/21",
