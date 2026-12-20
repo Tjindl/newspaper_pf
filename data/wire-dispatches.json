@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:37:12.586Z",
+  "generatedAt": "2026-12-20T17:45:14.212Z",
   "username": "tjindl",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "repoUrl": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 99148,
+      "stars": 99197,
       "logo": "https://github.com/vllm-project.png",
       "prs": [
         {
@@ -242,6 +242,46 @@
       "stars": 0,
       "logo": "https://github.com/Science-Undergraduate-Society.png",
       "prs": [
+        {
+          "title": "clouds",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/29",
+          "number": 29,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-20T10:41:41Z"
+        },
+        {
+          "title": "nav",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/28",
+          "number": 28,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-20T10:34:53Z"
+        },
+        {
+          "title": "finafont",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/27",
+          "number": 27,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-20T10:21:11Z"
+        },
+        {
+          "title": "font",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/26",
+          "number": 26,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-20T08:59:36Z"
+        },
+        {
+          "title": "font",
+          "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/25",
+          "number": 25,
+          "status": "merged",
+          "description": "",
+          "updatedAt": "2026-12-20T08:32:20Z"
+        },
         {
           "title": "font fix",
           "url": "https://github.com/Science-Undergraduate-Society/hackathon-info-2026/pull/24",
