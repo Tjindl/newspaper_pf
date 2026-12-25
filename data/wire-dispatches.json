@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:30:53.941Z",
+  "generatedAt": "2026-12-25T19:18:36.292Z",
   "username": "tjindl",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "repoUrl": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 99531,
+      "stars": 99584,
       "logo": "https://github.com/vllm-project.png",
       "prs": [
         {
