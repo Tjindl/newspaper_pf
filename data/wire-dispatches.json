@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:13:49.957Z",
+  "generatedAt": "2026-12-31T20:31:32.342Z",
   "username": "tjindl",
   "repos": [
     {
@@ -8,7 +8,7 @@
       "repoUrl": "https://github.com/vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
-      "stars": 99910,
+      "stars": 99963,
       "logo": "https://github.com/vllm-project.png",
       "prs": [
         {
@@ -243,6 +243,22 @@
       "logo": "https://github.com/Science-Undergraduate-Society.png",
       "prs": [
         {
+          "title": "Keep applications closed until the opening date is set",
+          "url": "https://github.com/Science-Undergraduate-Society/hack-the-coast-apps/pull/17",
+          "number": 17,
+          "status": "merged",
+          "description": "Sets `APPLICATION_OPENS` to `\"TBD\"`, so the form is read-only and submissions are refused. Drafts are kept. To open applications, replace it with the real date.",
+          "updatedAt": "2026-12-31T09:56:24Z"
+        },
+        {
+          "title": "Add an optional resume upload",
+          "url": "https://github.com/Science-Undergraduate-Society/hack-the-coast-apps/pull/13",
+          "number": 13,
+          "status": "open",
+          "description": "Adds an optional resume upload to the application form, like last year's.",
+          "updatedAt": "2026-12-31T09:27:21Z"
+        },
+        {
           "title": "Show progress when a Sheet sync needs several runs",
           "url": "https://github.com/Science-Undergraduate-Society/hack-the-coast-apps/pull/15",
           "number": 15,
@@ -257,14 +273,6 @@
           "status": "merged",
           "description": "Three small things the portal needs before applications open.",
           "updatedAt": "2026-12-30T08:22:06Z"
-        },
-        {
-          "title": "Add an optional resume upload",
-          "url": "https://github.com/Science-Undergraduate-Society/hack-the-coast-apps/pull/13",
-          "number": 13,
-          "status": "open",
-          "description": "Adds an optional resume upload to the application form, like last year's.",
-          "updatedAt": "2026-12-30T08:22:04Z"
         },
         {
           "title": "Add Sheet sync for missing applications and slow down autosave",
